@@ -1,0 +1,212 @@
+<!-- ★★★ এই অংশটুকুই শুধু আপনাকে বদলাতে হবে (লাইন ৩ থেকে ৯) ★★★ -->
+<script>
+const FIREBASE = {
+  apiKey: "AIzaSyD4gxlDEHdX4rZd3ZK8prSrmffEYd9YhgE",
+    authDomain: "trust-bd-bot.firebaseapp.com",
+    projectId: "trust-bd-bot",
+    storageBucket: "trust-bd-bot.firebasestorage.app",
+    messagingSenderId: "70079396229",
+    appId: "1:70079396229:web:4f1ab9bee311290502acec"
+  };
+const BOT = 'premium_app_official_bot';
+</script>
+<!-- ★★★ সেটিং শেষ। নিচের কিছু বদলাবেন না ★★★ -->
+<div id="fi">
+<style>
+#fi *{box-sizing:border-box}#fi{--bg:#050f26;--gd:#f2c14e;--cy:#22d3ee;--tx:#eef3ff;--mu:#93a5cc;font-family:system-ui,sans-serif;color:var(--tx);min-height:100vh;padding:0 14px 110px;background:radial-gradient(circle at 85% -5%,#1d4ed855,transparent 45%),radial-gradient(circle at 0 30%,#0ea5e922,transparent 40%),var(--bg)}
+#fi .hd{display:flex;align-items:center;gap:12px;padding:16px 0 8px}#fi .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#475569,#94a3b8);border:3px solid var(--gd);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#fff;flex:none;box-shadow:0 0 18px #f2c14e55}
+#fi .gr{flex:1;min-width:0}#fi .gr b{font-size:19px}#fi .gd{color:var(--gd)}#fi small{color:var(--mu)}#fi .gr small{display:block;margin-top:3px}
+#fi .bell{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid #2a4a8a;background:#0b1d44;display:flex;align-items:center;justify-content:center;font-size:20px}#fi .bell i{position:absolute;top:-4px;right:-2px;background:#ef4444;color:#fff;border-radius:10px;font-size:11px;font-style:normal;padding:1px 6px;font-weight:700}
+#fi .live{border:1px solid #2a4a8a;background:#0b1d44;border-radius:22px;padding:10px 14px;font-size:14px;font-weight:700}
+#fi .bal{text-align:center;margin:16px 0 14px}#fi .bal small{letter-spacing:2px;font-weight:700;color:#67e8f9}#fi .bal .n{font-size:46px;font-weight:800;margin:6px 0;text-shadow:0 0 30px #38bdf877}#fi .bal .n sup{font-size:15px;background:#12305f;border:1px solid #2a4a8a;border-radius:10px;padding:3px 8px;color:var(--gd);vertical-align:middle}
+#fi .tg{display:inline-block;background:#0b2b2a;border:1px solid #14532d;color:#4ade80;border-radius:14px;padding:5px 14px;font-size:14px;font-weight:700}
+#fi .glass{background:linear-gradient(135deg,#0f2a5e,#0a1a40);border:1px solid #2a4a8a;border-radius:24px;padding:18px;margin-bottom:14px;box-shadow:0 10px 30px #0006}
+#fi .lt{background:linear-gradient(135deg,#fff,#e4edff);color:#0a1a3a;border-radius:22px;padding:14px;margin-bottom:14px}#fi .lt small{color:#5b6b8c}
+#fi .g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}#fi .g2 .lt{margin:0}#fi .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}#fi .g3 .lt{margin:0;text-align:center;padding:14px 6px}
+#fi .ic{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;background:linear-gradient(135deg,#f2c14e,#b45309);flex:none}#fi .ic.b{background:linear-gradient(135deg,#22d3ee,#2563eb)}#fi .ic.p{background:linear-gradient(135deg,#a78bfa,#6366f1)}
+#fi .row{display:flex;align-items:center;gap:12px}#fi .big{font-size:30px;font-weight:800}#fi .sp{justify-content:space-between}
+#fi h3{margin:6px 0 12px;font-size:19px}#fi .qm{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+#fi .qm div{background:linear-gradient(160deg,#10285a,#0a1a40);border:1px solid #2a4a8a;border-radius:18px;padding:14px 2px;text-align:center;font-size:13px;font-weight:600}#fi .qm i{display:flex;width:44px;height:44px;margin:0 auto 8px;border-radius:14px;align-items:center;justify-content:center;font-style:normal;font-size:22px;background:linear-gradient(135deg,#1e3a8a,#0ea5e9)}
+#fi .btn{border:0;border-radius:16px;padding:15px;font-size:15px;font-weight:800;color:#fff;background:linear-gradient(135deg,#0ea5e9,#2563eb);width:100%;cursor:pointer;box-shadow:0 6px 20px #2563eb55;letter-spacing:.4px}
+#fi .btn.gold{background:linear-gradient(135deg,#fde68a,#f2c14e);color:#3b2a00;box-shadow:0 6px 20px #f2c14e44}#fi .btn.gn{background:linear-gradient(135deg,#10b981,#059669)}#fi .btn.rd{background:linear-gradient(135deg,#ef4444,#dc2626)}#fi .btn.off{background:#334155;color:#94a3b8;box-shadow:none}#fi .btn.dk{background:#0b1d44;border:1px solid var(--gd);color:var(--gd);box-shadow:none}
+#fi .btn.s{width:auto;padding:11px 16px;font-size:14px}#fi .btn.w{background:#fff;color:#0a1a3a;box-shadow:none}
+#fi .ring{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}#fi .ring div{width:60px;height:60px;border-radius:50%;background:#0a1a40;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+#fi .bar{height:9px;background:#1c3363;border-radius:9px;overflow:hidden;margin:10px 0}#fi .bar i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#f2c14e)}
+#fi .seg{display:flex;gap:8px;margin-bottom:14px}#fi .seg div{flex:1;text-align:center;padding:12px 4px;border-radius:16px;background:#0b1d44;border:1px solid #2a4a8a;font-weight:700;font-size:14px}#fi .seg .on{background:linear-gradient(135deg,#0ea5e9,#2563eb);border-color:#38bdf8}
+#fi .tk{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#fff,#eaf1ff);color:#0a1a3a;border-radius:20px;padding:14px;margin-bottom:12px}#fi .tk b{font-size:17px}#fi .tk small{color:#5b6b8c;display:block}
+#fi .tk .im{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;flex:none;color:#fff;background:linear-gradient(135deg,#6366f1,#22d3ee)}#fi .tk .im.v{background:linear-gradient(135deg,#ef4444,#f59e0b)}#fi .tk .im.t{background:linear-gradient(135deg,#0ea5e9,#38bdf8)}
+#fi .tag{display:inline-block;border-radius:8px;padding:2px 8px;font-size:11px;font-weight:800;background:#dbeafe;color:#1d4ed8;margin-left:6px}#fi .rw{color:#b45309;font-weight:800}
+#fi .vid{height:200px;border-radius:22px;background:linear-gradient(160deg,#0b1d44,#14306b);border:1px solid #38bdf8;display:flex;align-items:center;justify-content:center;margin-bottom:14px;position:relative}
+#fi .vid .pl{width:84px;height:84px;border-radius:50%;border:3px solid #38bdf8;background:#2563ebcc;display:flex;align-items:center;justify-content:center;font-size:34px;box-shadow:0 0 40px #38bdf8}
+#fi .st4{display:grid;grid-template-columns:1fr 1fr;gap:10px}#fi .st4>div{display:flex;gap:10px;align-items:center;background:#f1f5ff;border-radius:14px;padding:10px;font-size:13px}#fi .st4 .ic{width:38px;height:38px;font-size:16px}
+#fi input.t{width:100%;background:#fff;border:1px solid #c7d6f5;border-radius:14px;padding:14px;color:#0a1a3a;font-size:16px;margin:6px 0 10px}#fi label.l{font-weight:800;color:#0a1a3a;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+#fi .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}#fi .chips span{background:#fff;border:1px solid #c7d6f5;border-radius:12px;padding:8px 14px;font-weight:700;color:#0a1a3a}
+#fi .gw{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}#fi .gw div{border:2px solid #dbe4f7;border-radius:16px;padding:18px 6px;text-align:center;font-weight:800;color:#0a1a3a;background:#fff}#fi .gw .on{border-color:#ec4899;background:#fdf2f8}
+#fi .up{display:flex;gap:10px;margin-top:12px}#fi .up label{flex:1;border:2px dashed #94a3b8;border-radius:14px;padding:13px;text-align:center;background:#fff;color:#334155;cursor:pointer;font-size:14px;font-weight:600}
+#fi .mn{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#fff,#eaf1ff);color:#0a1a3a;border-radius:18px;padding:14px;margin-bottom:12px;font-weight:700}#fi .mn small{display:block;font-weight:400}#fi .mn .gr{flex:1}
+#fi .hist{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #d8e2f7;color:#0a1a3a}#fi .bd{border-radius:12px;padding:3px 10px;font-size:12px;font-weight:800}
+#fi .nt{background:linear-gradient(135deg,#1e3a8a,#0e7490);border-radius:20px;padding:14px;margin-bottom:14px;border:1px solid #38bdf8}
+#fi nav{position:fixed;bottom:10px;left:10px;right:10px;background:#0a1a40f2;border:1px solid #2a4a8a;border-radius:30px;display:flex;align-items:flex-end;padding:8px 4px;z-index:50;box-shadow:0 10px 40px #000a}
+#fi nav div{flex:1;text-align:center;font-size:12px;color:var(--mu);font-weight:600;padding:4px 0}#fi nav div span{display:block;font-size:22px}#fi nav .on{color:#67e8f9}
+#fi nav .mid{margin-top:-30px}#fi nav .mid span{width:62px;height:62px;border-radius:22px;margin:0 auto 2px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0ea5e9,#1d4ed8);border:2px solid var(--gd);box-shadow:0 0 24px #22d3ee88}
+</style>
+<div id="app"></div></div>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+const tg = Telegram.WebApp; tg.ready(); tg.expand(); try { tg.setHeaderColor('#050f26'); tg.setBackgroundColor('#050f26'); } catch (e) {}
+firebase.initializeApp(FIREBASE);
+const db = firebase.firestore(), U = db.collection('users'), W = db.collection('withdraws'), P = db.collection('proofs'), C = db.doc('config/main'), inc = firebase.firestore.FieldValue.increment, aU = firebase.firestore.FieldValue.arrayUnion;
+const DEF = { cur: '৳', code: 'BDT', reward: 1, daily: 30, wait: 13, hourly: 25, minRef: 0, minWd: 100, fee: 0, proc: '24 Hours', quick: '100,500,1000,5000', bonus: 5, missionTarget: 100, missionBonus: 0, auto: 1, support: '', net: '', net2: '', ads: {} };
+const tu = tg.initDataUnsafe.user || { id: 0, first_name: 'Guest' }, ID = String(tu.id);
+let S = { cfg: DEF, tasks: [], methods: [], notices: [], hist: [], me: null }, tab = 'home', tt = 'web', curT = '', busy = false, gw = '', lastAd = 0, tstart = {}, pimg = {}, tick = null, autoOn = false;
+const $ = s => document.getElementById(s), f2 = n => (+n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }), now = () => { const i = new Date().toISOString(); return [i.slice(0, 10), i.slice(0, 13)]; };
+const toast = m => { const d = document.createElement('div'); d.textContent = m; d.style.cssText = 'position:fixed;left:50%;top:70px;transform:translateX(-50%);background:#000d;color:#fff;padding:10px 16px;border-radius:20px;font:13px system-ui;z-index:2147483646;max-width:85%;text-align:center'; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); };
+const dbg = m => { if (location.hash.includes('debug')) { let d = $('axd'); if (!d) { d = document.createElement('div'); d.id = 'axd'; d.style.cssText = 'position:fixed;left:0;right:0;bottom:100px;max-height:30vh;overflow:auto;background:#000d;color:#0f0;font:11px monospace;padding:6px;z-index:2147483647;white-space:pre-wrap'; d.onclick = () => d.remove(); document.body.appendChild(d); } d.textContent += m + '\n'; } };
+const loadJS = (u, at = {}) => new Promise(r => { const s = document.createElement('script'); s.src = u; for (const k in at) s.setAttribute(k, at[k]); s.onload = () => r(1); s.onerror = () => r(0); document.head.appendChild(s); });
+const open = u => { try { tg.openLink(u); } catch (e) { window.open(u); } };
+/* ===== Ad networks: return 1 = দেখা শেষ, 0 = অসম্পূর্ণ/বন্ধ, -1 = অ্যাড নেই ===== */
+const LD = {};
+const NET = {
+  async adsgram(id) { if (!LD.ag) LD.ag = await loadJS('https://sad.adsgram.ai/js/sad.min.js'); if (!window.Adsgram) return -1;
+    try { const r = await window.Adsgram.init({ blockId: id }).show(); return r && r.done ? 1 : 0; } catch (e) { return e && e.state === 'playing' ? 0 : -1; } },
+  async monetag(id) { const fn = 'show_' + id; if (!window[fn]) await loadJS('https://libtl.com/sdk.js', { 'data-zone': id, 'data-sdk': fn });
+    if (typeof window[fn] !== 'function') return -1; try { await window[fn](); return 1; } catch (e) { return 0; } },
+  async gigapub(id) { if (!window.showGiga) await loadJS('https://ad.gigapub.tech/script?id=' + id);
+    if (typeof window.showGiga !== 'function') return -1; try { await window.showGiga(); return 1; } catch (e) { return 0; } },
+  async adexium(id) { if (!window.AdexiumWidget) await loadJS('https://cdn.tgads.space/assets/js/adexium-widget.min.js'); if (!window.AdexiumWidget) return -1;
+    return new Promise(res => { const w = new AdexiumWidget({ wid: id, adFormat: 'interstitial', debug: false });
+      w.on('adReceived', x => w.displayAd(x)); w.on('noAdFound', () => res(-1)); w.on('adPlaybackCompleted', () => res(1)); w.on('adClosed', () => res(0));
+      w.requestAd('interstitial'); setTimeout(() => res(0), 60000); }); },
+  async onclicka(id) { // Onclicka: SDK-এর ব্যবহার আমার স্মৃতি থেকে লেখা (যাচাই হয়নি); ব্যর্থ হলে -1 → Fallback নেটওয়ার্কে যাবে
+    try { if (typeof window.initCdTma !== 'function') await loadJS('https://js.onclckmn.com/static/onclicka.js');
+      if (typeof window.initCdTma !== 'function') return -1; if (!LD.oc || LD.ocid !== id) { LD.oc = await window.initCdTma({ id }); LD.ocid = id; }
+      await LD.oc(); return 1; } catch (e) { return 0; } },
+  async adsxuit(id) { // SDK শুধু Watch চাপলে লোড হয়; ফুলস্ক্রিন অ্যাড পেজে খুঁজে ধরা হয়
+    if (!window.__axLoaded) { await loadJS('https://adsxuit.com/sdk.js', { app_id: id }); window.__axLoaded = 1; }
+    return new Promise(res => {
+      let done = 0, ov = null, seen = 0; const t0 = Date.now();
+      const fin = v => { if (done) return; done = 1; clearInterval(iv); res(v); };
+      const vis = n => { const s = getComputedStyle(n); return s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > .05; };
+      const big = n => { if (n.nodeType !== 1 || !vis(n)) return false; const s = getComputedStyle(n), r = n.getBoundingClientRect(); return (n.tagName === 'IFRAME' || s.position === 'fixed' || s.position === 'absolute') && r.width >= innerWidth * .6 && r.height >= innerHeight * .6; };
+      const roots = () => { const o = []; for (const n of document.documentElement.children) { if (n === document.head) continue; if (n === document.body) { for (const c of n.children) if (c.id !== 'fi' && c.id !== 'axd' && !/^(SCRIPT|STYLE|LINK)$/.test(c.tagName)) o.push(c); } else o.push(n); } return o; };
+      const find = () => { for (const r of roots()) { if (big(r)) return r; for (const c of r.querySelectorAll('*')) if (big(c)) return c; } return null; };
+      if (typeof window.__axReset === 'function') window.__axReset();
+      document.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+      const iv = setInterval(() => { const el = Date.now() - t0;
+        if (!ov) { ov = find(); if (ov) seen = Date.now(); if (!ov && el > 14000) fin(-1); }
+        else if (!document.contains(ov) || !big(ov)) fin(Date.now() - seen >= 8000 ? 1 : 0);
+        if (el > 120000) fin(0); }, 300); }); }
+};
+async function runAd() {
+  const c = S.cfg; for (const n of [c.net, c.net2].filter(Boolean)) { const id = (c.ads || {})[n]; if (!id || !NET[n]) continue;
+    const t = Date.now(); let r = await NET[n](id); dbg(n + ' → ' + r); if (r === 0 && Date.now() - t < 3000) r = -1; if (r !== -1) return r; }
+  return -1;
+}
+
+async function boot() {
+  const c = await C.get(); if (c.exists) { const d = c.data(); S.cfg = { ...DEF, ...(d.cfg || {}) }; S.tasks = d.tasks || []; S.methods = d.methods || []; S.notices = d.notices || []; }
+  gw = S.methods[0] || '';
+  const r = U.doc(ID), s = await r.get();
+  if (!s.exists) { let ref = tg.initDataUnsafe.start_param || ''; if (ref === ID) ref = '';
+    const m = { id: ID, name: ((tu.first_name || '') + ' ' + (tu.last_name || '')).trim(), user: tu.username || '', bal: 0, earn: 0, ads: 0, refs: 0, refEarn: 0, done: [], pdone: [], day: '', td: 0, hr: '', th: 0, eday: '', et: 0, mday: '', seen: '', log: [], blocked: false, ref, joined: Date.now() };
+    await r.set(m); if (ref) U.doc(ref).update({ refs: inc(1) }).catch(() => {}); S.me = m; } else S.me = s.data();
+  const m = S.me; m.done = m.done || []; m.pdone = m.pdone || []; m.log = m.log || []; m.refEarn = m.refEarn || 0;
+  try { const h = await W.where('uid', '==', ID).get(); S.hist = h.docs.map(d => d.data()).sort((a, b) => b.ts - a.ts); } catch (e) {}
+  draw();
+}
+async function credit(a, src, extra = {}, loc = {}) { const m = S.me, [day] = now(), et = (m.eday === day ? m.et : 0) + a, log = [{ a, s: src, t: Date.now() }, ...(m.log || [])].slice(0, 25);
+  await U.doc(ID).update({ bal: inc(a), earn: inc(a), eday: day, et, log, ...extra }); Object.assign(m, { bal: m.bal + a, earn: m.earn + a, eday: day, et, log }, loc); }
+async function watch(auto) {
+  const say = m => auto ? toast(m) : alert(m);
+  if (busy) return false; const m = S.me, c = S.cfg, [day, hr] = now(), td = m.day === day ? m.td : 0, th = m.hr === hr ? m.th : 0;
+  if (!c.net || !(c.ads || {})[c.net]) return say('অ্যাড এখনো সেট করা হয়নি (Admin → Ad Networks)');
+  if (td >= c.daily) return say('আজকের অ্যাড লিমিট শেষ'); if (th >= c.hourly) return say('এই ঘণ্টার লিমিট শেষ');
+  const w = Math.ceil((lastAd + c.wait * 1000 - Date.now()) / 1000); if (w > 0) return say(w + ' সেকেন্ড অপেক্ষা করুন');
+  busy = true; const r = await runAd(); busy = false;
+  if (r === 1) { const rw = +c.reward; lastAd = Date.now();
+    await credit(rw, 'Ad reward', { ads: inc(1), day, hr, td: td + 1, th: th + 1 }, { ads: m.ads + 1, day, hr, td: td + 1, th: th + 1 });
+    if (m.ref && c.bonus > 0) { const b = rw * c.bonus / 100; U.doc(m.ref).update({ bal: inc(b), earn: inc(b), refEarn: inc(b) }).catch(() => {}); } say('✅ + ' + c.cur + rw);
+  } else if (r === 0) say('অ্যাড সম্পূর্ণ দেখেননি, রিওয়ার্ড পাননি।'); else say('এখন কোনো অ্যাড পাওয়া যাচ্ছে না, একটু পরে চেষ্টা করুন।');
+  draw(); return r === 1;
+}
+async function startAuto() { if (autoOn) return toast('Auto আগে থেকেই চালু'); autoOn = true; toast('Auto ads চালু ▶'); let f = 0;
+  while (autoOn) { const ok = await watch(true); f = ok ? 0 : f + 1; if (f >= 3) { autoOn = false; toast('Auto বন্ধ: অ্যাড নেই বা লিমিট শেষ'); break; } await new Promise(r => setTimeout(r, Math.max(2, S.cfg.wait) * 1000 + 600)); } }
+const stopAuto = () => { autoOn = false; toast('Auto ads বন্ধ ■'); };
+const go = t => { tab = t; draw(); window.scrollTo(0, 0); };
+const link = () => `https://t.me/${BOT}?startapp=${ID}`;
+const tk = t => t.daily ? t.id + '@' + now()[0] : t.id;
+const isDone = t => S.me.done.includes(tk(t)) || S.me.pdone.includes(tk(t));
+function openN() { const n = S.notices[0]; if (n && S.me.seen !== n.id) { S.me.seen = n.id; U.doc(ID).update({ seen: n.id }).catch(() => {}); } go('notice'); }
+function tOpen(id) { curT = id; go('td'); }
+function tStart() { const t = S.tasks.find(x => x.id == curT); tstart[t.id] = Date.now(); open(t.link); draw(); if (!tick) tick = setInterval(() => { if (tab == 'td') draw(); }, 1000); }
+async function tClaim() { const t = S.tasks.find(x => x.id == curT), k = tk(t); if (isDone(t)) return; await credit(+t.reward, t.name, { done: aU(k) }); S.me.done.push(k); alert('✅ + ' + S.cfg.cur + t.reward); go('tasks'); }
+function pick(inp) { const f = inp.files[0]; if (!f) return; const r = new FileReader(); r.onload = e => { const im = new Image(); im.onload = () => { const c = document.createElement('canvas'), s = Math.min(1, 700 / Math.max(im.width, im.height)); c.width = im.width * s; c.height = im.height * s; c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); pimg[curT] = c.toDataURL('image/jpeg', .6); draw(); }; im.src = e.target.result; }; r.readAsDataURL(f); }
+async function psub() { const t = S.tasks.find(x => x.id == curT), k = tk(t); if (isDone(t)) return; if (!pimg[curT]) return alert('আগে স্ক্রিনশট সিলেক্ট করুন');
+  await P.add({ uid: ID, name: S.me.name, tid: t.id, tname: t.name, reward: +t.reward, img: pimg[curT], st: 'pending', ts: Date.now() }); await U.doc(ID).update({ pdone: aU(k) }); S.me.pdone.push(k); delete pimg[curT]; alert('✅ প্রুফ জমা হয়েছে। যাচাইয়ের পর রিওয়ার্ড যোগ হবে।'); go('tasks'); }
+async function claimMission() { const m = S.me, c = S.cfg, [day] = now(); if (m.mday === day || !(c.missionBonus > 0)) return; await credit(+c.missionBonus, 'Daily mission bonus', { mday: day }, { mday: day }); alert('🎁 Bonus + ' + c.cur + c.missionBonus); draw(); }
+function sh() { const l = link(), e = encodeURIComponent; open(`https://t.me/share/url?url=${e(l)}&text=${e('এই বটে অ্যাড ও টাস্ক করে আয় করুন!')}`); }
+function qa(v) { $('wa').value = v === 'max' ? Math.floor(S.me.bal) : v; }
+async function wdr() { const a = +$('wa').value, m = S.me, ad = $('wad').value.trim(), c = S.cfg;
+  if (m.refs < c.minRef) return alert(`কমপক্ষে ${c.minRef} রেফার দরকার`); if (!gw) return alert('পেমেন্ট গেটওয়ে বেছে নিন'); if (ad.length < 5) return alert('সঠিক অ্যাকাউন্ট নম্বর/ঠিকানা দিন');
+  if (a < c.minWd) return alert(`মিনিমাম উইথড্র ${c.cur}${c.minWd}`); if (!(a > 0) || a > m.bal) return alert('ব্যালেন্স যথেষ্ট নয়');
+  const net = +(a * (1 - c.fee / 100)).toFixed(2); await U.doc(ID).update({ bal: inc(-a) }); const rec = { uid: ID, name: m.name, amt: a, fee: c.fee, net, method: gw, addr: ad, st: 'pending', ts: Date.now() }; await W.add(rec); S.hist.unshift(rec); m.bal -= a; alert('✅ রিকোয়েস্ট পাঠানো হয়েছে'); go('wh'); }
+function draw() {
+  const me = S.me, c = S.cfg, cur = c.cur, [day] = now(), td = me.day === day ? me.td : 0, et = me.eday === day ? me.et : 0;
+  if (me.blocked) { $('app').innerHTML = '<div class="glass" style="margin-top:60px;text-align:center"><h3>🚫 অ্যাকাউন্ট ব্লক করা হয়েছে</h3><p>সাহায্যের জন্য Support-এ যোগাযোগ করুন।</p></div>'; return; }
+  const si = S.notices.findIndex(n => n.id === me.seen), un = S.notices.length ? (si < 0 ? S.notices.length : si) : 0, nn = S.notices[0];
+  const hdr = `<div class="hd"><div class="av">${(me.name || 'U')[0]}</div><div class="gr"><b>${me.name} <span class="gd">✔</span></b><small>${me.user ? '@' + me.user : 'ID: ' + ID} • Free User</small></div><div class="bell" onclick="openN()">🔔${un ? '<i>' + un + '</i>' : ''}</div></div>`;
+  const back = (t, to) => `<div class="row" style="padding:16px 0 4px"><div class="bell" onclick="go('${to}')">‹</div><h3 style="margin:0;flex:1;text-align:center;padding-right:46px">${t}</h3></div>`;
+  const balBig = (lbl) => `<div class="bal"><small>${lbl} 👁</small><div class="n">${cur} ${f2(me.bal)} <sup>${c.code}</sup></div></div>`;
+  const mp = c.missionTarget > 0 ? Math.min(100, et / c.missionTarget * 100) : 0, tcount = ty => S.tasks.filter(t => t.type == ty).length;
+  const V = {};
+  V.home = hdr + `<div class="bal"><small>TOTAL BALANCE 👁</small><div class="n">${cur} ${f2(me.bal)} <sup>${c.code}</sup></div><span class="tg">▲ +${cur} ${f2(et)} Today</span></div>
+    <div class="glass"><div class="row"><div class="ic b">👛</div><div><small style="color:#67e8f9;font-weight:700;letter-spacing:1px">CURRENT PROFIT WALLET</small><div class="big">${cur} ${f2(me.bal)}</div><small>Available to withdraw</small></div></div><br><button class="btn w s" onclick="go('wd')">Withdraw →</button></div>
+    <div class="g2"><div class="lt"><div class="row"><div class="ic">🪙</div><div><small style="font-weight:700">TOTAL EARNED</small><div class="big" style="font-size:22px">${cur} ${f2(me.earn)}</div><small>All time</small></div></div></div><div class="lt"><div class="row"><div class="ic b">👥</div><div><small style="font-weight:700">MY NETWORK</small><div class="big" style="font-size:26px">${me.refs}</div><small>Members</small></div></div></div></div>
+    ${nn ? `<div class="nt" onclick="openN()"><b>📢 ${nn.title}</b><br><small style="color:#cfe8ff">${nn.text.slice(0, 120)}${nn.text.length > 120 ? '…' : ''}</small></div>` : ''}
+    <h3>Quick Menu</h3><div class="qm">${[['earn', '📊', 'Earn'], ['tasks', '📝', 'Tasks'], ['ref', '👥', 'Team'], ['wd', '👛', 'Wallet'], ['pro', '👤', 'Profile'], ['wh', '🧾', 'Payouts'], ['eh', '📈', 'History'], ['sup', '🎧', 'Support']].map(x => `<div onclick="go('${x[0]}')"><i>${x[1]}</i>${x[2]}</div>`).join('')}</div>
+    <div class="glass" style="border-color:#f2c14e88"><div class="row"><div class="ic">📅</div><div class="gr"><b style="font-size:20px">Daily Mission</b><br><small style="color:#7dd3fc">Complete tasks & earn up to</small><div class="big gd">${cur} ${c.missionBonus > 0 ? c.missionBonus + ' Bonus' : c.missionTarget}</div></div><div class="ring" style="background:conic-gradient(var(--gd) ${mp}%,#1c3363 0)"><div>${Math.round(mp)}%</div></div></div>
+      <div class="bar"><i style="width:${mp}%"></i></div>${mp >= 100 && c.missionBonus > 0 && me.mday !== day ? `<button class="btn gold" onclick="claimMission()">🎁 Claim ${cur}${c.missionBonus} Bonus</button>` : `<button class="btn gold" onclick="go('earn')">Go →</button>`}</div>`;
+  V.earn = hdr + balBig('TOTAL BALANCE') + `<div class="glass" style="background:linear-gradient(135deg,#1e1b6b,#1d4ed8)"><div class="row"><div class="ic b">▶</div><div><div class="big" style="font-style:italic;font-size:26px">ADS REWARD <span class="gd">CENTER</span></div><small style="color:#7dd3fc">Watch Ads • Earn Rewards • Instant Credit</small></div></div></div>
+    <div class="g3"><div class="lt"><div style="font-size:26px">⏱</div><small style="font-weight:700">WAIT TIME</small><div class="big" style="font-size:24px">${c.wait} Sec</div><small>Per Ad</small></div><div class="lt"><div style="font-size:26px">📶</div><small style="font-weight:700">DAILY LIMIT</small><div class="big" style="font-size:24px">${c.daily}</div><small>Ads / Day</small></div><div class="lt"><div style="font-size:26px">🎯</div><small style="font-weight:700">DAILY MISSION</small><div class="big" style="font-size:24px">${c.missionTarget} ${c.code}</div><small>Daily Target</small></div></div>
+    <div class="lt"><div class="row sp"><div class="row"><div class="ic">🏆</div><div><b>Daily Mission Progress</b><br><small>Complete to unlock bonus</small></div></div><div><span class="big" style="color:#2563eb">${Math.floor(et)}</span><small>/${c.missionTarget}</small></div></div><div class="bar"><i style="width:${mp}%"></i></div><small>${Math.round(mp)}% Completed • ${td}/${c.daily} ads today</small></div>
+    <button class="btn" style="padding:20px;font-size:18px" onclick="watch()">▶ WATCH AD & EARN</button><p style="text-align:center"><small>🛡 Safe & Instant Reward • No Hidden Fees</small></p>
+    ${c.auto ? '<button class="btn dk" onclick="startAuto()">Auto Show Ads ▶</button><br><br><button class="btn dk" onclick="stopAuto()">Stop Auto Ads ■</button>' : ''}`;
+  const row = t => { const dn = isDone(t); return `<div class="tk"><div class="im ${t.type == 'video' ? 'v' : t.type == 'tg' ? 't' : ''}">${{ web: '🌐', video: '▶', tg: '✈' }[t.type]}</div><div class="gr"><b>${t.name}</b><span class="tag">${{ web: 'WEB', video: 'VIDEO', tg: 'JOIN' }[t.type]}</span><small>${(t.desc || '').slice(0, 42)}</small><span class="rw">🪙 ${cur}${f2(t.reward)}</span> <small style="display:inline">• ⏱ ${t.sec}s</small></div>${dn ? '<span class="bd" style="background:#dcfce7;color:#15803d">✔ Done</span>' : `<button class="btn s" onclick="tOpen('${t.id}')">Start →</button>`}</div>`; };
+  const list = S.tasks.filter(t => t.type == tt), cnt = list.filter(isDone).length;
+  V.tasks = hdr + `<div class="bal"><small>TASK CENTER</small><div style="color:#cfe8ff">Complete tasks • Earn ${c.code} instantly</div></div><div class="seg">${[['web', '🌐 Web'], ['video', '▶ Video'], ['tg', '✈ Telegram']].map(x => `<div class="${tt == x[0] ? 'on' : ''}" onclick="tt='${x[0]}';draw()">${x[1]} (${tcount(x[0])})</div>`).join('')}</div>
+    <div class="g2"><div class="lt"><div class="big">${list.length - cnt}</div><small style="font-weight:700">AVAILABLE</small></div><div class="lt" style="background:linear-gradient(135deg,#fff,#fff3d6)"><div class="big">${cnt}</div><small style="font-weight:700">COMPLETED</small></div></div>
+    <h3>ACTIVE MISSIONS</h3>${list.map(row).join('') || '<div class="lt">কোনো টাস্ক নেই</div>'}`;
+  const t = S.tasks.find(x => x.id == curT);
+  if (tab == 'td' && t) { const st = tstart[t.id], left = st ? Math.ceil(t.sec - (Date.now() - st) / 1000) : null, dn = isDone(t); let act;
+    if (dn) act = '<button class="btn off">✔ সম্পন্ন</button>'; else if (!st) act = `<button class="btn" style="padding:20px;font-size:18px" onclick="tStart()">▶ START TASK<br><small style="color:#cfe8ff;font-weight:400">Tap to begin this task</small></button>`;
+    else if (left > 0) act = `<button class="btn off">অপেক্ষা করুন ${left}s</button>`; else if (t.proof) act = `<div class="up"><label>${pimg[t.id] ? '✔ স্ক্রিনশট নির্বাচিত' : '☁ স্ক্রিনশট সিলেক্ট করুন'}<input type="file" accept="image/*" hidden onchange="pick(this)"></label><button class="btn gold s" onclick="psub()">সাবমিট</button></div>`; else act = '<button class="btn gn" onclick="tClaim()">🎁 CLAIM REWARD</button>';
+    const steps = t.type == 'video' ? [['🖥', 'Watch video', 'Watch the full video carefully'], ['⚡', 'Start Task', 'Tap the button below to begin'], ['⚙', 'Complete work', 'Do the task as instructed'], ['🖼', t.proof ? 'Submit screenshot' : 'Claim reward', t.proof ? 'Upload proof to get reward' : 'Get your reward']] : [['🔗', 'Open link', 'Tap Start Task to open'], ['⏱', `Stay ${t.sec}s`, 'Wait until timer ends'], ['⚙', 'Complete work', 'Do the task as instructed'], ['🖼', t.proof ? 'Submit screenshot' : 'Claim reward', t.proof ? 'Upload proof to get reward' : 'Get your reward']];
+    V.td = back(t.type == 'video' ? 'VIDEO TASK' : t.type == 'tg' ? 'TELEGRAM TASK' : 'WEB TASK', 'tasks') + `<div class="row sp" style="margin:12px 0"><div class="row"><div class="ic b">${{ web: '🌐', video: '▶', tg: '✈' }[t.type]}</div><div><b style="font-size:20px">${t.name}</b><br><small>Watch • Earn • Submit</small></div></div><div class="glass" style="margin:0;padding:8px 14px;border-color:#f2c14e"><small>★ EARN</small><div class="big gd" style="font-size:20px">${c.code} ${f2(t.reward)}</div></div></div>
+      ${t.type == 'video' ? `<div class="vid" onclick="open('${t.link}')"><div class="pl">▶</div><div style="position:absolute;left:14px;bottom:12px"><b>Task Instruction Video</b><br><small>Please watch the full video to continue</small></div></div>` : ''}
+      <div class="lt"><b>📄 Instructions</b><p style="color:#334155">${t.desc || 'No instructions added yet'}</p></div><div class="lt"><b>How To Do This Work ✨</b><div class="st4" style="margin-top:10px">${steps.map((s, i) => `<div><div class="ic ${i % 2 ? '' : 'b'}">${s[0]}</div><div><b>${i + 1}. ${s[1]}</b><br><small>${s[2]}</small></div></div>`).join('')}</div></div>${act}`; }
+  V.ref = hdr + `<div class="bal"><small>YOUR REFERRAL BALANCE 👁</small><div class="n">${f2(me.refEarn)} <sup>${c.code}</sup></div><div style="color:#67e8f9">Earn ${c.code} for every friend who joins</div></div>
+    <div class="g2"><div class="lt"><small style="font-weight:700">TOTAL NETWORK</small><div class="big">${me.refs}</div><small>Active referrals</small></div><div class="lt"><small style="font-weight:700">BONUS RATE</small><div class="big">${c.bonus}<small>%</small></div><small>Lifetime bonus</small></div></div>
+    <div class="lt"><div class="row sp"><b>🔗 YOUR NETWORK LINK</b><small>● ${me.refs} INVITES</small></div><div class="row" style="margin-top:10px"><input class="t" id="rl" readonly value="${link()}" style="margin:0;flex:1;min-width:0;font-size:13px"><button class="btn s" onclick="navigator.clipboard.writeText($('rl').value);alert('কপি হয়েছে')">COPY ⧉</button></div></div>
+    <button class="btn" style="padding:18px;font-size:17px" onclick="sh()">✈ Share on Telegram ›</button><p style="text-align:center"><small>🛡 Get ${c.bonus}% per referral • 👥 Grow your network • 👛 Withdraw in ${c.code}</small></p>`;
+  const quick = String(c.quick).split(',').map(x => x.trim()).filter(Boolean);
+  V.wd = back('WALLET WITHDRAW', 'home') + `<div class="glass"><div class="row sp"><small style="font-weight:700;color:#e2e8f0">👛 WITHDRAWABLE PROFIT</small><span class="tg" style="color:#fde68a;background:#2a2308;border-color:#6b5416">● AVAILABLE</span></div><div class="bal" style="margin:10px 0"><div class="n">${c.code} ${f2(me.bal)}</div></div>
+      <div class="g3" style="margin:0;text-align:center"><div><small>⏱ Min. Withdraw</small><br><b class="gd">${cur} ${c.minWd}</b></div><div><small>🛡 Processing</small><br><b>${c.proc}</b></div><div><small>⚡ Fee</small><br><b class="gd">${c.fee}%</b></div></div></div>
+    <div class="lt"><label class="l">💳 WITHDRAWAL AMOUNT <span class="tag" onclick="qa('max')" style="background:#fef3c7;color:#b45309">MAX</span></label><input class="t" id="wa" type="number" placeholder="${cur}  Enter amount (${c.code})"><div class="chips">${quick.map(q => `<span onclick="qa(${q})">${cur} ${q}</span>`).join('')}</div>
+      <label class="l">📍 ACCOUNT ADDRESS <small>${S.methods.join(' / ')}</small></label><input class="t" id="wad" placeholder="Enter your account number / address"><small>ⓘ Make sure your number is correct and active.</small>
+      <label class="l" style="margin-top:14px">💳 PAYMENT GATEWAY <small>Required</small></label><div class="gw">${S.methods.map(m => `<div class="${m == gw ? 'on' : ''}" onclick="gw='${m}';draw()">${m}</div>`).join('')}</div></div>
+    <button class="btn" style="padding:20px;font-size:17px" onclick="wdr()">👛 CONFIRM WITHDRAWAL →</button><p style="text-align:center"><small>🔒 Your funds are secure and encrypted</small></p>`;
+  V.pro = back('PROFILE', 'home') + `<div style="text-align:center;margin:8px 0 14px"><div class="av" style="width:100px;height:100px;margin:0 auto;font-size:40px">${(me.name || 'U')[0]}</div><h2 style="margin:10px 0 2px">${me.name} <span style="color:#22d3ee">✔</span></h2><small>${me.user ? '@' + me.user : 'ID: ' + ID}</small><br><span class="tg" style="margin-top:6px;color:#fde68a;background:#2a2308;border-color:#6b5416">💎 FREE USER</span></div>
+    <div class="lt" style="text-align:center"><small style="font-weight:700;float:left">👛 MAIN BALANCE</small><div class="big" style="font-size:38px;clear:both">${c.code} ${f2(me.bal)}</div><button class="btn s" onclick="go('wd')">Withdraw →</button><br><br><button class="btn s w" style="border:1px solid #2563eb;color:#2563eb" onclick="go('wh')">🕘 Transaction History</button></div>
+    <div class="g3"><div class="lt"><small style="font-weight:700">LIFETIME EARN</small><div class="big" style="font-size:18px">${c.code} ${f2(me.earn)}</div></div><div class="lt"><small style="font-weight:700">EARN TODAY</small><div class="big" style="font-size:18px">${c.code} ${f2(et)}</div></div><div class="lt"><small style="font-weight:700">ADS VIEWED</small><div class="big" style="font-size:22px">${me.ads}</div></div></div>
+    <div class="mn" onclick="go('ref')"><div class="ic b">👥</div><div class="gr">Referral Network<small>Invite friends & earn ${c.bonus}% bonus</small></div><div style="text-align:center"><b style="color:#2563eb;font-size:22px">${me.refs}</b><small>Total Referrals</small></div></div>
+    <div class="mn" onclick="go('eh')"><div class="ic">📈</div><div class="gr">Earning History<small>View all your earnings</small></div>›</div><div class="mn" onclick="go('sup')"><div class="ic p">🎧</div><div class="gr">Support Center<small>Get help from admin</small></div>›</div>`;
+  V.wh = back('PAYOUT HISTORY', 'pro') + `<div class="lt">${S.hist.map(h => { const x = { pending: ['#f59e0b', 'Pending'], approved: ['#10b981', 'Approved'], rejected: ['#ef4444', 'Rejected'] }[h.st] || ['#64748b', h.st]; return `<div class="hist"><div><b>${cur}${f2(h.amt)}</b> <small>${h.method}</small><br><small>${new Date(h.ts).toLocaleString()}</small></div><span class="bd" style="background:${x[0]}22;color:${x[0]}">${x[1]}</span></div>`; }).join('') || '<div style="text-align:center;padding:30px"><small>কোনো উইথড্র রিকোয়েস্ট নেই</small></div>'}</div>`;
+  V.eh = back('EARNING HISTORY', 'pro') + `<div class="lt">${(me.log || []).map(l => `<div class="hist"><div><b>${l.s}</b><br><small>${new Date(l.t).toLocaleString()}</small></div><b style="color:#15803d">+${cur}${f2(l.a)}</b></div>`).join('') || '<div style="text-align:center;padding:30px"><small>এখনো কোনো ইনকাম নেই</small></div>'}</div>`;
+  V.notice = back('ANNOUNCEMENTS', 'home') + (S.notices.map(n => `<div class="lt"><b>📢 ${n.title}</b><br><small>${new Date(n.ts).toLocaleString()}</small><p style="color:#1e293b;white-space:pre-wrap">${n.text}</p></div>`).join('') || '<div class="lt" style="text-align:center">কোনো নোটিশ নেই</div>');
+  if (tab == 'sup') { tab = 'home'; if (c.support) tg.openTelegramLink(c.support); else alert('Support link সেট করা নেই'); }
+  $('app').innerHTML = (V[tab] || V.home) + `<nav>${[['home', '🏠', 'Home'], ['tasks', '📝', 'Tasks'], ['earn', '🪙', 'EARN'], ['wd', '👛', 'Wallet'], ['pro', '👤', 'Profile']].map(x => `<div class="${tab == x[0] || (tab == 'td' && x[0] == 'tasks') ? 'on' : ''} ${x[0] == 'earn' ? 'mid' : ''}" onclick="go('${x[0]}')"><span>${x[1]}</span>${x[2]}</div>`).join('')}</nav>`;
+}
+boot().catch(e => { $('app').innerHTML = '<div class="glass" style="margin-top:60px"><b>ERR:</b> ' + (e.message || e) + '</div>'; });
+</script>
